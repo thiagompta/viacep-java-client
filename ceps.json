@@ -1,0 +1,16 @@
+[
+  {
+    "cep": "19430-011",
+    "logradouro": "Rua Nazareth",
+    "bairro": "Centro",
+    "localidade": "Marabá Paulista",
+    "uf": "SP"
+  },
+  {
+    "cep": "04515-010",
+    "logradouro": "Avenida Lavandisca",
+    "bairro": "Indianópolis",
+    "localidade": "São Paulo",
+    "uf": "SP"
+  }
+]
